@@ -1,0 +1,11 @@
+{
+  "rules": [
+    {"type": "word",  "find": "CLIENTE", "replace": "JOÃO SILVA", "scope": "all"},
+    {"type": "text",  "find": "Agência Caxito", "replace": "Agência Talatona", "scope": "body"},
+    {"type": "regex", "find": "(\\d{2})/(\\d{2})/(\\d{4})", "replace": "\\3-\\2-\\1"},
+    {"type": "paragraph", "index": 12, "replace": "Texto novo do parágrafo 12"},
+    {"type": "cell",   "table": 0, "row": 1, "col": 2, "replace": "AKZ"},
+    {"type": "row",    "table": 0, "row": 2, "values": ["01/06/2026", null, "Depósito"]},
+    {"type": "column", "table": 0, "col": 3, "start_row": 1, "values": ["10,00", "20,00", "30,00"]}
+  ]
+}

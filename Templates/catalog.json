@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "atlantico",
+      "name": "Banco Millennium Atlântico",
+      "sourceDocx": "ATLANTICO.docx"
+    },
+    {
+      "id": "bfa",
+      "name": "Banco de Fomento Angola",
+      "sourceDocx": "BFA.docx"
+    },
+    {
+      "id": "bic",
+      "name": "Banco BIC Angola",
+      "sourceDocx": "BIC.docx"
+    },
+    {
+      "id": "economico",
+      "name": "Banco Económico",
+      "sourceDocx": "ECONOMICO.docx"
+    }
+  ]
+}
